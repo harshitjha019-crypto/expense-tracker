@@ -2,7 +2,7 @@
 
 A responsive expense tracker built with HTML, CSS and vanilla JavaScript. No frameworks or libraries.
 
-Live demo: https://YOUR-USERNAME.github.io/expense-tracker/
+Live demo: https://harshitjha019-crypto.github.io/expense-tracker/
 
 ## Features
 - Add, edit and delete expenses (amount, category, date, note)
